@@ -20,5 +20,7 @@ Goals (project scope)
 Document conventions
 
 This document uses the following conventions
+
 • Python languages
+
 • Python libraries (pandas, numpy, and other)
